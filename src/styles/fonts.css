@@ -1,0 +1,25 @@
+/* System font stack with SF Pro fallback */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", "Roboto", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Ensure font weights are properly supported */
+.font-regular,
+[class*="SF_Pro_Text:Regular"] {
+  font-weight: 400;
+}
+
+.font-medium,
+[class*="SF_Pro_Text:Medium"] {
+  font-weight: 500;
+}
+
+.font-semibold,
+[class*="SF_Pro_Text:Semibold"] {
+  font-weight: 600;
+}
+
+.font-bold,
+[class*="SF_Pro_Text:Bold"] {
+  font-weight: 700;
+}
